@@ -181,6 +181,26 @@
 			]
 		},
 		{
+			"name": "alex",
+			"path": "./",
+			"type": "dir",
+			"full": "alex",
+			"children": [
+				{
+					"name": "page.js",
+					"path": "alex",
+					"type": "file",
+					"full": "alex/page.js"
+				},
+				{
+					"name": "readme.md",
+					"path": "alex",
+					"type": "file",
+					"full": "alex/readme.md"
+				}
+			]
+		},
+		{
 			"name": "app.js",
 			"path": "./",
 			"type": "file",
